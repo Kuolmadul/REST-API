@@ -1,0 +1,8 @@
+# Node dependencies
+node_modules/
+blue-lagoon-api/node_modules/
+
+# macOS files
+.DS_Store
+
+
